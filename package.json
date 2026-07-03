@@ -1,0 +1,30 @@
+{
+  "name": "playwright_project_20260603",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rd /s /q test-results",
+    "test": "npx playwright test",
+    "ct": "npm run clean && npx playwright test",
+    "cth": "npm run clean && npx playwright test --headed",
+    "th": "npx playwright test --headed",
+    "tm": "npx playwright test --max-failures=1",
+    "tl": "npx playwright test --reporter=line"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  },
+  "dependencies": {
+    "csv-parse": "^6.2.1",
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
+    "parse": "^8.6.0",
+    "xlsx": "^0.18.5"
+  }
+}
